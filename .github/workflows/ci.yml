@@ -94,7 +94,7 @@ jobs:
       - name: Cachix (push privkey)
         # Pinned to a full commit SHA (v15) so CI never runs a mutable upstream ref; this action
         # handles the write token, so an upstream re-tag must not silently change its code.
-        uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866
+        uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d
         with:
           name: privkey
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
@@ -166,7 +166,7 @@ jobs:
       # upload their (large, non-reusable) VM-test outputs.
       - name: Cachix (pull privkey)
         # Pinned to a full commit SHA (v15) so CI never runs a mutable upstream ref.
-        uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866
+        uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d
         with:
           name: privkey
           skipPush: true
